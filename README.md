@@ -6,7 +6,7 @@
 
 ### 👋 Hi! I'm **Jian-Huang Lyu**
 
-Focus on **Computer Vision**、**LLM/VLM Application** and **Medical Image Segmentation** · 📍 Tainan, Taiwan
+Focus on **Computer Vision**、**eHealth**、**LLM/VLM Application** and **Medical Image Segmentation** · 📍 Tainan, Taiwan
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-JHWEB-1e3c72?style=for-the-badge&logo=githubpages&logoColor=white)](https://jianhuanglyu.github.io/JHWEB/)
 [![Email](https://img.shields.io/badge/Email-a7929771%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:a7929771@gmail.com)
@@ -19,7 +19,7 @@ Focus on **Computer Vision**、**LLM/VLM Application** and **Medical Image Segme
 ## 🧑‍💻 About Me
 
 I'm a master's student in Electrical Engineering (Computer Science Group) at National Cheng Kung University (NCKU).  
-I focus on computer vision, LLM/VLM Application, and medical image segmentation, with end-to-end experience spanning dataset construction, model training, LLM / VLM applications, and edge-device deployment.  
+I focus on computer vision, LLM/VLM Application, and eHealth, with end-to-end experience spanning dataset construction, model training, LLM / VLM applications,eHealth applications, and edge-device deployment.  
 During my summer internship, I proposed and independently built a pathology image abnormality localization and structured reporting system. I also led a 7-person course project team to deploy a quantized edge AI model on NVIDIA Jetson.
 
 ---
