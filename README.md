@@ -49,9 +49,9 @@ During my summer internship, I proposed and independently built a pathology imag
 ## 📊 GitHub Stats
 <div align="center">
 
-<img height="185" src="https://github-stats-extended.vercel.app/api?username=JianHuangLyu&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-<img height="185" src="https://github-stats-extended.vercel.app/api/top-langs/?username=JianHuangLyu&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" />
+<img src="https://github-stats-extended.vercel.app/api?username=JianHuangLyu&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&line_height=20" alt="GitHub Stats" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=JianHuangLyu&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" />
 
-<img height="200" src="https://streak-stats.demolab.com?user=JianHuangLyu&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=JianHuangLyu&theme=tokyonight&hide_border=true&card_width=770" alt="GitHub Streak" />
 
 </div>
