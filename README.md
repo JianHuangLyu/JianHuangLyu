@@ -47,7 +47,6 @@ During my summer internship, I proposed and independently built a pathology imag
 ---
 
 ## 📊 GitHub Stats
-
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=JianHuangLyu&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
