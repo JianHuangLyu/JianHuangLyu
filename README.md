@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=000000&center=true&vCenter=true&width=640&lines=Computer+Vision+%7C+EHealth+applications;Multimodal+AI+%26+LLM%2FVLM+Applications;Edge+AI+Deployment+on+NVIDIA+Jetson+Xavier" alt="Typing SVG" />
 
-### 👋 Hi! I'm **Jian-Huang Lyu**
+###  Hi👋 I'm **Jian-Huang Lyu**
 
 Focus on **Computer Vision**、**EHealth**、**LLM/VLM Application** and **Medical Image Segmentation** · 📍 Tainan, Taiwan
 
