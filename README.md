@@ -6,7 +6,7 @@
 
 ###  Hi👋 I'm **Jian-Huang**
 
-Focus on **Computer Vision**、**EHealth**、**LLM/VLM Application** and **Medical Image Segmentation** · 📍 Tainan, Taiwan
+Focus on **Computer Vision**、**EHealth**、**LLM/VLM Application** and **Medical Image Segmentation/Detection** · 📍 Tainan, Taiwan
 
 [![Email](https://img.shields.io/badge/Email-a7929771%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:a7929771@gmail.com)
 [![HackMD](https://img.shields.io/badge/HackMD-%40abcd09500-333333?style=for-the-badge&logo=hackmd&logoColor=white)](https://hackmd.io/@abcd09500)
